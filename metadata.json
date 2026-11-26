@@ -1,0 +1,6 @@
+{
+  "name": "다독임 — 지친 교사를 위한 마음 상담실",
+  "description": "수업과 업무, 관계에 지친 선생님들이 잠시 숨을 고르고 따뜻한 대화를 나눌 수 있는 교사 위로 상담 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
